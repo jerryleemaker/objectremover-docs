@@ -1,5 +1,7 @@
 # ObjectRemover Docs
 
+[![mcptry](https://mcptry.com/badge/video.objectremover/objectremover)](https://mcptry.com/servers/video.objectremover/objectremover)
+
 Public documentation for [ObjectRemover](https://objectremover.video/), an AI tool that removes objects, people, and burned-in text from videos and photos in the browser or inside Adobe Premiere Pro.
 
 This repository contains guides and reference material only. It does not contain product source code, models, or plugin code.
